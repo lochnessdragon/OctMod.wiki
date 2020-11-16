@@ -2,4 +2,4 @@ Welcome to the OctMod wiki!
 
 Commands
 ==========
-- /mob
+- [/mob](https://github.com/lochnessdragon/OctMod/wiki/Mob-Command)
